@@ -1,0 +1,66 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Card from "../components/Card.astro";
+---
+
+<Layout>
+  <div>
+    <div>
+      <h1>About</h1>
+      <h3>Lorem ipsum ...ksad askjdas</h3>
+      <button>Download</button>
+    </div>
+    <div>
+      <h1>Stack</h1>
+      <ul>Java</ul>
+      <ul>Python</ul>
+      <ul>FastApi</ul>
+      <ul>Spring Boot</ul>
+      <ul>PostgreSQL</ul>
+    </div>
+    <div>
+      <h1>Projects</h1>
+      <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+        <Card
+          title="PerformTrack"
+          description="Este es un card reutilizable y con estilo."
+          href="https://github.com/luismolina-dev/PerformTrack"
+        >
+          <p style="margin-top:0.7rem; color:#5b5bf0; font-size:0.9rem;">
+            Puedes usar slot para contenido extra.
+          </p>
+        </Card>
+        <Card
+          title="ExpenseManager"
+          description="Otra tarjeta con descripción corta."
+          href="https://github.com/luismolina-dev/ExpenseManager"
+        >
+          <p style="margin-top:0.7rem; color:#5b5f73; font-size:0.9rem;">
+            Más contenido opcional dentro del slot.
+          </p>
+        </Card>
+        <Card
+          title="TalentFlow"
+          description=""
+          href="https://github.com/luismolina-dev/TalentFlow"
+        />
+        <Card
+          title="JWT"
+          description="Authentication system with JWT"
+          href="https://github.com/luismolina-dev/JWT"
+        />
+        <Card
+          title="Production-System"
+          description=""
+          href="https://github.com/luismolina-dev/Production-System"
+        />
+      </div>
+    </div>
+    <div>
+      <h1>Contact</h1>
+      <ul>email</ul>
+      <ul>linkedIn</ul>
+      <ul>github</ul>
+    </div>
+  </div>
+</Layout>
