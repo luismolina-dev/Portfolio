@@ -1,0 +1,32 @@
+---
+import GithubIcon from '../components/Icons/GithubIcon.astro'
+import '../styles/global.css'
+---
+
+<article class="contacts">
+  <a
+    class="card-link"
+    href="https://www.linkedin.com/in/luis-molina-454a02214/"
+  >
+    <img
+    class="logo"
+      src="/linkedin.svg"
+      alt="linkedin logo"
+      width="40"
+      height="40"
+      style="vertical-align:middle; margin-right:0.35rem;"
+    />
+  </a>
+  <a class="card-link" href="https://github.com/luismolina-dev">
+    <GithubIcon class="bg-[#4F5D75]"/>
+  </a>
+</article>
+
+<style>
+    
+.contacts {
+    display: flex;
+    align-items: start;
+}   
+
+</style>

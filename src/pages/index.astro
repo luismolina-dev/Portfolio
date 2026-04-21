@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Card from "../components/Card.astro";
+import Contact from "../components/Contact.astro"
 ---
 
 <Layout>
@@ -17,6 +18,7 @@ import Card from "../components/Card.astro";
       <ul>FastApi</ul>
       <ul>Spring Boot</ul>
       <ul>PostgreSQL</ul>
+      <ul>Docker</ul>
     </div>
     <div>
       <h1>Projects</h1>
@@ -26,18 +28,12 @@ import Card from "../components/Card.astro";
           description="Este es un card reutilizable y con estilo."
           href="https://github.com/luismolina-dev/PerformTrack"
         >
-          <p style="margin-top:0.7rem; color:#5b5bf0; font-size:0.9rem;">
-            Puedes usar slot para contenido extra.
-          </p>
         </Card>
         <Card
           title="ExpenseManager"
           description="Otra tarjeta con descripción corta."
           href="https://github.com/luismolina-dev/ExpenseManager"
         >
-          <p style="margin-top:0.7rem; color:#5b5f73; font-size:0.9rem;">
-            Más contenido opcional dentro del slot.
-          </p>
         </Card>
         <Card
           title="TalentFlow"
@@ -57,10 +53,14 @@ import Card from "../components/Card.astro";
       </div>
     </div>
     <div>
-      <h1>Contact</h1>
-      <ul>email</ul>
-      <ul>linkedIn</ul>
-      <ul>github</ul>
+      <Contact>
     </div>
   </div>
 </Layout>
+
+<style>
+  button {
+    background-color: #8EF9F3;
+    color: #171738;
+  }
+</style>
